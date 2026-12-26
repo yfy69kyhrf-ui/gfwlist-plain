@@ -1,10 +1,10 @@
 
 [AutoProxy 0.2.9]
-! Checksum: RGiCFVFFSbxUI4R94Xv0fA
+! Checksum: toQJzxD9kPx+7hB/92ObQA
 ! Expires: 6h
 ! Title: GFWList4LL
 ! GFWList with EVERYTHING included
-! Last Modified: Fri, 25 Dec 2026 15:06:39 +0000
+! Last Modified: Sat, 26 Dec 2026 16:28:09 +0000
 !
 ! HomePage: https://github.com/gfwlist/gfwlist
 ! License: https://www.gnu.org/licenses/old-licenses/lgpl-2.1.txt
@@ -1289,6 +1289,8 @@ iipdigital.usembassy.gov
 ||9bis.net
 ||9news.com.au
 !--------------------AA-------------------------
+||anntw.com
+||asiatimes.com
 ||aicu.cc
 ||livingatlas.arcgis.com
 ||basemaps.arcgis.com
@@ -1468,6 +1470,8 @@ iipdigital.usembassy.gov
 !--boxun.azurewebsites.net doesn't exist.
 ||boxun*.azurewebsites.net
 !--------------------BB-------------------------
+||businessinsider.jp
+||bunshun.jp
 ||buygpt.pro
 ||boylove.cc
 ||blue-plus.net
@@ -1640,6 +1644,11 @@ iipdigital.usembassy.gov
 ||bwh1.net
 ||bypasscensorship.org
 !--------------------CC-------------------------
+||chugoku-np.co.jp
+||chibanippo.co.jp
+||chiangraitimes.com
+||cdns.com.tw
+||cnews.com.tw
 ||cohere.com
 ||cnyes.com
 ||cmoney.tw
@@ -1889,6 +1898,7 @@ iipdigital.usembassy.gov
 ||mike.cz.cc
 ||nic.cz.cc
 !--------------------DD-------------------------
+||diamond.jp
 ||danmakus.com
 ||duck.ai
 ||dh.net
@@ -2255,6 +2265,8 @@ iipdigital.usembassy.gov
 ||fxcm-chinese.com
 ||f95zone.to
 !--------------------GG-------------------------
+||gunosy.com
+||globalnewstv.com.tw
 ||greenbean.media
 ||gamma.app
 ||c.go-mpulse.net
@@ -2397,6 +2409,7 @@ iipdigital.usembassy.gov
 ||gunsamerica.com
 |http://gvlib.com
 !--------------------HH-------------------------
+||hokkaido-np.co.jp
 ||hkfeature.com
 ||hkcourtnews.com
 ||hkcitycreation.com
@@ -2536,6 +2549,8 @@ iipdigital.usembassy.gov
 ||hypothes.is
 ||ebook.hyread.com.tw
 !--------------------II-------------------------
+||jbpress.ismedia.jp
+||i-meihua.com
 ||itsacg.com
 ||ipac.global
 ||infosec.exchange
@@ -2662,6 +2677,7 @@ iipdigital.usembassy.gov
 ||iyouport.com
 ||iyouport.org
 !--------------------JJ-------------------------
+||j-cast.com
 ||ga.jspm.io
 ||javchu.com
 ||jkforum.net
@@ -2714,6 +2730,9 @@ iipdigital.usembassy.gov
 ||juziyue.com
 ||cdn.jwplayer.com
 !--------------------KK-------------------------
+||kyoto-np.co.jp
+||kobe-np.co.jp
+||kanaloco.jp
 ||kimootoko.net
 ||kards.com
 ||kfor.com
@@ -2769,6 +2788,7 @@ iipdigital.usembassy.gov
 ||kzaobao.com
 ||kzeng.info
 !--------------------LL-------------------------
+||news.livedoor.com
 ||limedia.tw
 ||lifesitenews.com
 ||linux.sb
@@ -2862,6 +2882,7 @@ iipdigital.usembassy.gov
 ||lzmtnews.org
 ||leonardo.ai
 !--------------------MM-------------------------
+||mainichi.jp
 ||mobilism.org
 ||my-formosa.com.tw
 ||moneynet.com.tw
@@ -3038,6 +3059,12 @@ iipdigital.usembassy.gov
 ||mypopescu.com
 ||myspacecdn.com
 !--------------------NN-------------------------
+||newsdig.tbs.co.jp
+||news.ntv.co.jp
+||nishinippon.co.jp
+||nifty.com
+||www3.nhk.or.jp
+||newspicks.com
 ||nhentai.com
 ||nextapple.com
 ||njavtv.com
@@ -3156,6 +3183,7 @@ iipdigital.usembassy.gov
 ||nybooks.com
 ||nypost.com
 !--------------------OO-------------------------
+||okinawatimes.co.jp
 ||oldmapsonline.org
 ||umap.openstreetmap.fr
 ||overdrive.com
@@ -3228,6 +3256,8 @@ iipdigital.usembassy.gov
 ||ow.ly
 ||ozvoice.org
 !--------------------PP-------------------------
+||president.jp
+||pinview.com.tw
 ||pulsehknews.com
 ||passiontimes.hk
 ||po-kaki-to.com
@@ -3542,6 +3572,8 @@ iipdigital.usembassy.gov
 ||raphael.app
 ||rule34.us
 !--------------------SS-------------------------
+||smartnews.com
+||slownews.com
 ||spacedesk.net
 ||singpao.com.hk
 ||shanghainationalparty.com
@@ -3790,6 +3822,13 @@ iipdigital.usembassy.gov
 ||syncback.com
 ||sotwe.com
 !--------------------TT-------------------------
+||txbiz.tv-tokyo.co.jp
+||tokyo-np.co.jp
+||thaipbsworld.com
+||thaiexaminer.com
+||thaipublica.org
+||taiwantimes.com.tw
+||taronews.tw
 ||thewitnesshk.com
 ||thestar.com
 ||thestandard.com.hk
@@ -4445,6 +4484,7 @@ iipdigital.usembassy.gov
 ||xxxx.com.au
 |http://xxxymovies.com
 !--------------------YY-------------------------
+||yomiuri.co.jp
 ||mc.yandex.ru
 ||youversionapi.com
 ||yfsp.tv
